@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-nextjs-rendering-platform",
+  "iv": "qYV0X78Ha_4GKjI6",
+  "authTag": "t8Pv_qwZOyJXnnVQVXxr8A",
+  "ciphertext": "2xP8zebA1yrHDqe1huXIAAr8_GI865rUH3hZKJ1WODWgX3gzEODGZ5qIsYZmJaCaNiOBQualmuMmmO1IuyLmik7Gj2SONkGPS8gckmo7FoO5SP1D3G5Uq9t3d9uj_Ygr8uwDLV2dajyH3ws2lX0uoXFUMEBShhvbh0bwNdB5yB80aCzcFZZhbE5IreHolXrLkGkLVT2jBBLgOREc9NEQuQaNG8ojPXkVzlzc--XXgYoaSgayMONI4NMh2q2fH8ONbYoAo3tz6_yRS3VQ37JEupKcDzlD1ET0ZdCOLpSGDNEzizcrDSYPLMTS2_CjYR4H_QYf5ORl-VBserikBZvZLEIpzQgovNI0k_-7lI5fDuxR-fnCXRV60DcJ3BIRWm51oPS6B3q79-VwT1HSENWkozU532ndLVx0SjswyiZquwQH4yIQSKAa4bbQsTbIB9ZCgH8f-A8J2otnRQ_mU5J49aoSyc2xXy0kSytZnEtjD0uJ41em9KMQgGgTzUZCAvUqV9hZJg_hSfqk8zdTRhrmbP6H1b6B_jdT5-_6j6UL74rOnKhok-VKwRHNyF-LnQkIbHHy_yUwsMzwg7B1fMwHgv4gWIrASGPQbXveyM_VK-cHgI_dnZUuirmG2Jeg26fa8l-qLKWHtjUKkY0Nzhg7BUeZH_rI8_c26jP76HMN6t1dbxBseVAcnxhhnQMX1citJTTpqJsqZMDBgr6qYsMPYazpaQyecUmaWzesgqjmlsEmOHi4Ck-8ok1n_9Jw8aDp_HFhrq-sLfCPCu5czQ",
+  "encryptedAt": "2026-12-11T10:17:28.566Z"
+}
