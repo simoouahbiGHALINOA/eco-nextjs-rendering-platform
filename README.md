@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-nextjs-rendering-platform) | [README](https://github.com/simoouahbiGHALINOA/eco-nextjs-rendering-platform#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-nextjs-rendering-platform/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## ☁️ Nextjs Rendering Platform
+
+**About 🐳:** Next.js Rendering Platform is an ECO-SYS project concept for 🧩 Languages and application stacks, documented in a dedicated repository.
+
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-nextjs-rendering-platform/](https://simoouahbighalinoa.github.io/eco-nextjs-rendering-platform/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥭
+
+🦥 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
